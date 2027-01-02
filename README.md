@@ -4,6 +4,16 @@ Sistema web de gestión hecho para Corporación EMSI, pensado para que sus traba
 
 **Estado:** hay partes sin terminar (ver [Limitaciones conocidas](#limitaciones-conocidas)); el historial de commits es de agosto de 2025.
 
+<p>
+  <img alt="C#" src="https://img.shields.io/badge/C%23-9c2f26?style=flat-square">
+  <img alt=".NET 8" src="https://img.shields.io/badge/.NET_8-9c2f26?style=flat-square&logo=dotnet&logoColor=white">
+  <img alt="ASP.NET Core MVC" src="https://img.shields.io/badge/ASP.NET_Core_MVC-9c2f26?style=flat-square">
+  <img alt="Entity Framework Core 9" src="https://img.shields.io/badge/EF_Core_9-9c2f26?style=flat-square">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-9c2f26?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Bootstrap 5" src="https://img.shields.io/badge/Bootstrap_5-9c2f26?style=flat-square&logo=bootstrap&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-9c2f26?style=flat-square&logo=docker&logoColor=white">
+</p>
+
 [Qué hace](#qué-hace) · [Tecnologías](#tecnologías) · [Cómo ejecutarlo](#cómo-ejecutarlo) · [English summary](#english-summary)
 
 ## Qué hace
